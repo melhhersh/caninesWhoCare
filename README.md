@@ -46,7 +46,7 @@ A complete local recreation of the Canines Who Care page from PAWS Shelter of Ce
 - Mandy & Ruthie
 - Lucienne & Nelson
 - Stephanie & Nellie
-- Deidre & Rowdy
+- Diedre & Rowdy
 - Jackie & Maverick
 - Charleen & Franklin
 - Lauren & Coco
